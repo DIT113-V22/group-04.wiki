@@ -1,5 +1,6 @@
-### User Story 4.1 Save drawn paths
+### Functional Requirements
 As a user, I want to save drawn paths, so that I can reuse them later. 
+The system shall save the drawn paths 
 
 
 ### User Story 4.2 Save movement instructions (linked with User Story 1) 
