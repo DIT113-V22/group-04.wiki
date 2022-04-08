@@ -12,7 +12,7 @@
 
 ### Constraints
 1. The system shall save paths with a specific extension.
-2. The system shall allow exports of specific extension.
+2. The system shall allow imports of specific extension.
 
 
 
