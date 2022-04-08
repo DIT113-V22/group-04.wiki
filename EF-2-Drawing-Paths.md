@@ -1,19 +1,11 @@
-### User Story 2.1 The user should be able to draw physically
 
-As a user, I want to use my finger to draw a path on a grid so that I can provide instructions to the car to follow.
+2.1 The system shall allow the users to draw paths for the car to follow. 
 
-### User Story 2.2 They need to be able to add a background image
+2.2 The system shall allow the users to upload a background image as a floor plan to draw the path on top of it. 
 
-As a user, I want to be able to upload a background image, like a floor plan so that I can draw the path on top of it.
+2.3 The system shall convert the drawn path to a set of movement instructions for the car to follow. 
 
-### User Story 2.3 The path from the drawing need to be converted to a set of movement instructions for a car
-
-As a user, I want the paths I have drawn to be converted to movement instructions for the car to follow.
-
-### User Story 2.4 The scale of the graph is set
-
-As a user, I want to set the scale of the graph, so that I can decide the real-life size of the path. 
-
+2.4 The system shall allow the users to set the scale of the graph. 
 
 ### User Story 2.5 Calculate the length of the drawn path
 
