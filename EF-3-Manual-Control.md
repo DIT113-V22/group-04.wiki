@@ -1,8 +1,20 @@
-### User Story 3.1 The user is able to use the joystick to control the car
-As a user, I want to be able to control the car using the joystick on the mobile app so that I can manually control the car when needed.
+### Functional Requirements
 
-### User Story 3.2 The path travelled by the car is visualised on the emulator 
-As a user, I want to see the emulator draw the path the car has travelled so that I can visualise it.
+1. The system shall allow the user to control the direction and speed of the car using the joystick.
 
-### User Story 3.3 Obstacle detection
-As a user, I want the car to be able to detect obstacles so that the car does not crash and I can manually override if needed
+2. The system shall visualise the current speed of the car.
+
+3. The system shall alert the user if the car is going to crash (i.e. is getting closer to an obstacle).
+
+4. The system shall allow the user to control the speed of the car, up to a maximum of 1 m/s.
+
+5. The system shall visualise the path travelled by the car on the emulator.
+
+
+### Non-Functional Requirements
+
+1. The system shall allow the user to accelerate from a stationary position to a speed of 1m/s within 2 seconds.
+
+2. The system shall send and receive information with a maximum time lag of 250 milliseconds.
+
+
