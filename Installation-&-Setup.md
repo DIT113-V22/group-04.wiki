@@ -23,7 +23,8 @@
 #### If using Java tool for testing
 
 5. Open the project in your IDE of choice
-6. If you need to make modifications to the messages and topics, you can do so, but note that the arduino sketch will need to be updated as well.
+6. If you need to make modifications to the messages and topics, you can do so, but note that the arduino sketch will need to be updated as well. In which case, you only need to save and recompile the sketch in SMCE.
+7. Have fun!
 
 #### If using the Android app
 
