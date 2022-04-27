@@ -10,6 +10,8 @@
 
 5. The system shall visualise the path travelled by the car on the emulator.
 
+6. The system shall have a feed of the car's POV.
+
 
 ### Non-Functional Requirements
 
