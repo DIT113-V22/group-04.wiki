@@ -8,11 +8,9 @@
 
 4. The system shall allow the user to control the speed of the car, up to a maximum of 100 percentage of speed.
 
-5. The system shall visualise the path travelled by the car on the emulator.
+5. The system shall show a FPP view of the car on the application.
 
-6. The system shall have a feed of the car's POV.
-
-7. The system shall allow the user to save the joystick movements and play them later.
+6. The system shall allow the user to save the joystick movements and play them later.
 
 
 ### Non-Functional Requirements
