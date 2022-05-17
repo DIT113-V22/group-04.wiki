@@ -19,6 +19,6 @@
 
 ### Non-Functional Requirements
 
-1. The system should allow the users to draw paths via a canvas.
+1. The system should allow the user to draw a path smoothly on a canvas.
 
 
