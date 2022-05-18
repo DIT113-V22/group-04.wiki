@@ -12,7 +12,7 @@
 2. Clone this repository.
 
 ## HiveMQ setup
-# Please note that this will run HiveMQ as a local service on the computer it starts on, and assumes you are aware of how port-forwarding works to enable other devices to connect to it should you want to control this via a physical phone for example.
+#### Please note that this will run HiveMQ as a local service on the computer it starts on, and assumes you are aware of how port-forwarding works to enable other devices to connect to it should you want to control the car via a physical phone for example.
 
 3. Navigate to your HiveMQ install directory
     1. You will probably need to edit the run.bat or run.sh to modify the port used, as it is commonly used by other programs and features.
