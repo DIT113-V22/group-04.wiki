@@ -9,7 +9,7 @@
 - [Installation & Setup](https://github.com/DIT113-V22/group-04/wiki/Installation-&-Setup)
 - [Previous History](https://github.com/DIT113-V22/group-04/wiki/Previous-History)
 --- 
-## Contributors
+## Group Members
 - Aieh Eissa
 - Burak Askan
 - Chanisra Charoenpol Magnusson
