@@ -9,7 +9,7 @@
 
 
 ### The application in horizontal mode while its being used in draw mode:
-![minicarmockup2](https://user-images.githubusercontent.com/90006777/164907504-ef98daf7-cd92-449d-92b5-5ba428c9321d.png)
+![2022-05-19-05-21-23](https://user-images.githubusercontent.com/90006777/169197800-b12b499f-1e29-4371-b8d3-29806aeba6ea.gif)
 
 
 
