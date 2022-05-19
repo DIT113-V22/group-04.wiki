@@ -14,6 +14,10 @@
 
 
 ### The application in vertical mode while being used in manual drive mode. 
-![minicarmockup1](https://user-images.githubusercontent.com/90006777/164908917-b1bcbe42-9155-4aa8-b062-3000e6c11408.png)
+<img width="316" alt="Screenshot 2022-05-17 at 15 54 22" src="https://user-images.githubusercontent.com/90006777/169203252-34103c85-5bff-4051-b65a-9b9f6e905256.png">
+
+### The application in vertical mode accessing previous driven recordings.
+<img width="314" alt="Screenshot 2022-05-17 at 15 54 46" src="https://user-images.githubusercontent.com/90006777/169203276-da4c3120-0137-4f79-840b-2af5698918b1.png">
+
 
 ## - Note that this is not the final look of the app and changes may arise in future updates. 
