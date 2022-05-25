@@ -1,5 +1,5 @@
-A core part of the application and its use case is the ability to save paths
-and re-execute them on demand.
+Milestone Saving Paths is for saving movement instructions from both the manual-control joystick and draw-mode canvas. In the case of draw-mode, the image of the path is also saved.
+These instructions will be saved across multiple instances and saved to the local device. They can be executed through the app.
 
 ### Functional Requirements
 1. The system shall allow users save the drawn paths.
