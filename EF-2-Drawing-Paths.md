@@ -10,7 +10,7 @@
 
 5. The system shall calculate and make show the length of the drawn path.
 
-6. The system shall constantly update the user regarding the percentage of the path traveled by the car.
+6. The system shall constantly update the user regarding the distance traveled by the car.
 
 7. The system shall allow the car to detect obstacles and switch to manual mode.
 
