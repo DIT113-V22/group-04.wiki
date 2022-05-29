@@ -1,6 +1,5 @@
 
-
-# **This is a brief history of how the app has changed from previous iterations. **
+# **This is a brief history of how the app has changed from previous iterations before current app release version 1.0**
 
 
 ## The following content is from pre-release Version 1.0
