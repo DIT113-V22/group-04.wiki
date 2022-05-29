@@ -7,16 +7,17 @@
 ![minicarmockup3](https://user-images.githubusercontent.com/90006777/164904899-14d80772-93ca-4ad3-92bb-3133abf509cf.png)
 
 
-### The application main screen connecting and subscribing to the car:
-![drawbotfinal1](https://user-images.githubusercontent.com/90006777/170891780-1fb3ba42-46f3-45e9-b2e6-b1cdd73f129c.gif)
 
-### The application in vertical mode while being used in manual drive mode while recording and deleting driven path: 
-![drawbotfinal recording manual](https://user-images.githubusercontent.com/90006777/170891727-7e3eb049-bef0-4ddd-bd99-0c67f59d61a8.gif)
+### The application in horizontal mode while its being used in draw mode:
+![androiddraw2](https://user-images.githubusercontent.com/90006777/169199058-fd525184-8971-4d13-89a5-36170c8009e3.gif)
 
-### The application in vertical mode while its being used to draw on the canvas in draw mode:
-![drawbotfinal recording draw](https://user-images.githubusercontent.com/90006777/170891583-ef07ae98-1568-4f11-9f62-c9654689b501.gif)
 
-### The application in vertical mode, saving the image drawn to gallary, uploading the saved images from gallary to canvas:
-![drawbotfinal recording draw save2](https://user-images.githubusercontent.com/90006777/170891607-d38488d6-71e9-4dba-9943-de64ba1b70c0.gif)
+
+### The application in vertical mode while being used in manual drive mode: 
+<img width="316" alt="Screenshot 2022-05-17 at 15 54 22" src="https://user-images.githubusercontent.com/90006777/169203252-34103c85-5bff-4051-b65a-9b9f6e905256.png">
+
+### The application in vertical mode accessing previous driven recordings:
+<img width="314" alt="Screenshot 2022-05-17 at 15 54 46" src="https://user-images.githubusercontent.com/90006777/169203276-da4c3120-0137-4f79-840b-2af5698918b1.png">
+
 
 ## - Note that this is not the final look of the app and changes may arise in future updates. 
