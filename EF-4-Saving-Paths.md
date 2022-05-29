@@ -13,4 +13,3 @@ These instructions will be saved across multiple instances and saved to the loca
 1. The system shall only save the paths that the users want.
 2. The system shall only save the movement instructions that the users want.
 3. The system shall ensure exported paths do not contain virus/bugs.
-4. The system shall save paths with a specific extension.
